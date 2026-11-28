@@ -1,5 +1,3 @@
-# zChuckyX.github.io
-
 # Profile
 
 - **Name:** Kunuch Sitthinet
