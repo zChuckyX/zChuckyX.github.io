@@ -1,2 +1,2 @@
 # Steg
- ![Profile photo](/public/garfield.png)
+ ![Profile photo](/public/kunuch-6630200071-christmas.png)
