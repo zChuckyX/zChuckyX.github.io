@@ -18,5 +18,5 @@ Login Authentication (ระบบยืนยันตัวตน) คือ�
 
 ## 4. สมาชิกในกลุ่ม ง๊องแง๊ง เงอะงะ
 
-Kunuch Sitthinet 6630200071 [Fingerprint](https://zChuckyX.github.io/Fingerprint), [Auth](https://zChuckyX.github.io/MFA) <br>
-Thinnakorn Jintakawes 6630200225 [Fingerprint](https://thinnakorn99.github.io/Fingerprint), [Auth](https://thinnakorn99.github.io/MFA) 
+Kunuch Sitthinet 6630200071 [Fingerprint](https://zChuckyX.github.io/Fingerprint), [Auth](https://zChuckyX.github.io/Auth) <br>
+Thinnakorn Jintakawes 6630200225 [Fingerprint](https://thinnakorn99.github.io/Fingerprint), [Auth](https://thinnakorn99.github.io/Auth) 
